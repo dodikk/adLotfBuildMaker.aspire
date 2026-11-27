@@ -1,0 +1,6 @@
+[submodule "adLotfBuildMaker"]
+	path = adLotfBuildMaker
+	url = https://github.com/dodikk/adLotfBuildMaker-backend.git
+[submodule "adLotfBuildMaker.FrontEnd.vue"]
+	path = adLotfBuildMaker.FrontEnd.vue
+	url = https://github.com/dodikk/adLotfBuildMaker.FrontEnd.vue.git
